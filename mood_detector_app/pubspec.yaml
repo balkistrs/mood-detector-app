@@ -1,0 +1,40 @@
+name: mood_detector_app
+description: Application mobile de reconnaissance d'humeur avec IA
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  
+  # Camera & Images (pour mobile uniquement)
+  image_picker: ^1.0.4
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # UI & Animations
+  flutter_animate: ^4.5.2
+  google_fonts: ^6.1.0
+  confetti: ^0.7.0
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  
+  # Utilities
+  url_launcher: ^6.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
